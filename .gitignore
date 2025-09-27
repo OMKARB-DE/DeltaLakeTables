@@ -1,0 +1,107 @@
+# Delta Lake Tables .gitignore
+
+# Delta Lake files
+*.parquet
+*.crc
+_delta_log/
+delta-table/
+warehouse/
+
+# Databricks specific files
+.databricks/
+databricks-cli.log
+*.dbc
+
+# Spark checkpoint and temporary directories
+checkpoint/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+*.tmp
+*.temp
+
+# Logs
+*.log
+logs/
+
+# Configuration files with secrets
+config/secrets.json
+config/credentials.json
+.env.local
+.env.production
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Backup files
+*.bak
+*.backup
+
+# Test outputs
+test-results/
+coverage/
+.coverage
+
+# Docker
+.dockerignore
+Dockerfile.local

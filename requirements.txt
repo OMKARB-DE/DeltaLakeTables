@@ -1,0 +1,35 @@
+# Delta Lake Tables Project Requirements
+
+# Core Delta Lake and Spark dependencies
+delta-spark>=2.4.0
+pyspark>=3.4.0
+
+# Data processing and analysis
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Databricks utilities (optional, for local development)
+databricks-cli>=0.17.0
+databricks-connect>=13.0.0
+
+# Development and testing tools
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
+pre-commit>=2.20.0
+
+# Documentation
+mkdocs>=1.4.0
+mkdocs-material>=8.5.0
+
+# Jupyter notebook support (optional)
+jupyter>=1.0.0
+ipykernel>=6.15.0
+
+# Environment management
+python-dotenv>=0.19.0
+
+# Note: This project primarily uses SQL scripts that run in Databricks
+# Python dependencies are optional and mainly for local development,
+# testing, and notebook-based workflows.

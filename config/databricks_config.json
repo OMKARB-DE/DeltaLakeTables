@@ -1,0 +1,52 @@
+{
+  "project_name": "DeltaLakeTables",
+  "description": "Delta Lake table operations and demonstrations",
+  "version": "1.0.0",
+  "databricks": {
+    "runtime_version": "13.3.x-scala2.12",
+    "spark_version": "3.4.1",
+    "node_type": "i3.xlarge",
+    "driver_node_type": "i3.xlarge",
+    "num_workers": 2,
+    "auto_termination_minutes": 60,
+    "spark_conf": {
+      "spark.sql.adaptive.enabled": "true",
+      "spark.sql.adaptive.coalescePartitions.enabled": "true",
+      "spark.databricks.delta.optimizeWrite.enabled": "true",
+      "spark.databricks.delta.autoCompact.enabled": "true"
+    },
+    "init_scripts": [],
+    "libraries": [
+      {
+        "pypi": {
+          "package": "delta-spark>=2.4.0"
+        }
+      }
+    ]
+  },
+  "database": {
+    "name": "deltalaketables",
+    "location": "dbfs:/user/hive/warehouse/deltalaketables.db",
+    "tables": [
+      {
+        "name": "sales_info",
+        "type": "DELTA",
+        "description": "Sales transaction data for demonstrations"
+      }
+    ]
+  },
+  "paths": {
+    "sql_scripts": "sql/",
+    "documentation": "docs/",
+    "config": "config/"
+  },
+  "deployment": {
+    "environments": ["development", "staging", "production"],
+    "default_environment": "development"
+  },
+  "monitoring": {
+    "enable_logging": true,
+    "log_level": "INFO",
+    "metrics_collection": true
+  }
+}
